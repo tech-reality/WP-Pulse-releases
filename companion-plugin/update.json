@@ -1,0 +1,11 @@
+{
+  "version": "1.1.2",
+  "requires": "5.6",
+  "requires_php": "7.4",
+  "tested": "7.2",
+  "changes": [
+    "WordPress now shows when there is a newer copy of this plugin, and can install it like any other.",
+    "Reports every plugin and theme on the site and whether it is active, so WP Pulse can warn you about known security problems.",
+    "After a plugin or theme has been installed, asks WordPress to look for updates again, so there is no gap in the report."
+  ]
+}
