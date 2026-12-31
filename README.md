@@ -8,6 +8,18 @@ For Apple silicon Macs (M1 or later), macOS 15 or later · by [Tech Reality](htt
 
 ![The WP Pulse window listing three websites and the updates waiting on each. The websites are made-up examples.](assets/app.png)
 
+## Security notice, 31 December 2026: update the plugin on your sites
+
+**If a site uses LiteSpeed Cache, please update WP Pulse Read-Only to version 1.1.3 now.** On other sites, update it when convenient.
+
+LiteSpeed Cache versions before 7.9.2 could keep a copy of a site's WP Pulse report and give it to someone who had not signed in. The report lists the site's WordPress and PHP versions, and its plugins and themes with their versions and waiting updates. It holds no passwords, customer details or content.
+
+1. In WordPress, open **Dashboard > Updates** and install WP Pulse Read-Only 1.1.3. If it is not listed, click **Check again**.
+2. If the site uses LiteSpeed Cache, choose **LiteSpeed Cache > Toolbox > Purge > Purge All - LSCache**, so no earlier copy is left. Version 1.1.3 also does this for these reports, the next time WordPress looks for updates.
+3. Update LiteSpeed Cache too, to 7.9.2 or later. The same fault affected some of WordPress's own private replies.
+
+The app itself does not need replacing. Version 1.2.0 of the app comes with plugin 1.1.2, so after adding a new site, check its Updates page for 1.1.3. On WordPress older than 5.8, [download the plugin](companion-plugin/wp-pulse-readonly-1.1.3.zip) and upload it under Plugins > Add New.
+
 ## What it does
 
 - **All your sites in one list,** grouped by site or by type of update.
